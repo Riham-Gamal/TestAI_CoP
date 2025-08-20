@@ -1,0 +1,3 @@
+com\ai_cop\pages\LoginPageActions.class
+com\ai_cop\pages\LoginPageLocators.class
+com\ai_cop\base\BaseTest.class
