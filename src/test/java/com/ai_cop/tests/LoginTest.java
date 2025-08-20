@@ -30,7 +30,7 @@ public class LoginTest extends BaseTest {
         loginPage.enterPassword("abc987");
         loginPage.clickLogin();
         String errorMsg = loginPage.getInvalidLoginMessage();
-        Assert.assertTrue(errorMsg.contains("Invalid credentials"), "Error message not displayed for invalid login.");
+        Assert.assertTrue(errorMsg.contains("Invalid Login credentials"), "Error message not displayed for invalid login.");
     }
 
     @AfterMethod
