@@ -1,2 +1,2 @@
 Copilot chat instructions:
-- limit explanations to 1-2 sentences
+- limit explanations to 3 sentences
